@@ -1,0 +1,50 @@
+/* Container do carrossel */
+.hero-slider-ngb {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Estilizando as bolinhas de navegação (dots) */
+.hero-slider-ngb .carousel-indicators {
+    position: absolute;
+    left: 0;
+    bottom: 23px;
+    width: 100%;
+    text-align: center;
+    margin: 0; /* Remova a margem padrão do Bootstrap */
+    padding: 0;
+}
+
+/* Estilizando cada bolinha (dot) */
+.hero-slider-ngb .carousel-indicators li {
+    height: 6px;
+    width: 6px;
+    background: #ffffff;
+    opacity: 0.5;
+    border-radius: 50%;
+    margin-right: 10px;
+    -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+    border: none; /* Remova a borda padrão */
+    text-indent: -999px; /* Esconde o texto que o ng-bootstrap pode gerar */
+}
+
+/* Estilo para a bolinha ativa */
+.hero-slider-ngb .carousel-indicators .active {
+    width: 30px;
+    border-radius: 50px;
+    opacity: 1;
+}
+
+.carousel-control-prev-icon span,
+.carousel-control-next-icon span {
+  display: none;
+}
+
+.visually-hidden {
+    display: none !important;
+  }
